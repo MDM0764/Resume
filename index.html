@@ -1,340 +1,469 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        
-        <link rel="stylesheet" href="css\bootstrap.css" >
-        <link rel="stylesheet" href="css\bootstrap-reboot.css" >
-        <link rel="stylesheet" href="css\bootstrap.css" >
-        <link rel="stylesheet" href="css\fontawesome.min.css" >
-        <link rel="stylesheet" href="css\fontawesome.css" >
-        <link rel="stylesheet" href="css\all.css" >
-        <link rel="stylesheet" href="css\main.css" >
-        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet"> 
-        <link href='https://fonts.googleapis.com/css?family=Muli' rel='stylesheet'>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohammed Mishkath — Software Engineer (Acting Tech Lead) targeting Senior Java Developer, Senior Software Engineer and Tech Lead roles. Java, Spring Boot, Kafka, microservices. 7+ years across banking, fintech and telecom. Open to remote roles and global relocation (GCC preferred).">
+    <link rel="canonical" href="https://mdm0764.github.io/Resume/">
 
-        <title>Portfiolio</title>
-    </head>
-    <body id="home" data-bs-spy="scroll" data-bs-target=".navbar">
-        <!---loader-->
- <div class="loader-wrapper">
-    <div class="loader"></div>
-</div>
-        <header>
-        <div id="navigation">
-            <div class="dark-overlay">
-                <div class="inner">
-                    <nav class="navbar navbar-expand-lg bg-transparent fixed-top mb-3 nav">
-                        <div class="container">
-                            <a class="navbar-brand" href="#"><img src=".\images\mm.svg" alt="Mohammed Mishkath" style="width:25px"></a>
-                            <button class="navbar-toggler custom-toggler" data-toggle="collapse" data-target="#navbarcollapse"><span class="navbar-toggler-icon"></span></button>
-                                <div class="collapse navbar-collapse" id="navbarcollapse">
-                                    <ul class="navbar-nav ml-auto">
-                                        <li class="nav-item active">
-                                            <a class="nav-link" href="#home" onclick="displayNavbar()">Home</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a class="nav-link" href="#about" onclick="displayNavbar()">About</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a class="nav-link" href="#workExperience" onclick="displayNavbar()">Experience</a>
-                                        </li class="nav-item">
-                                        <li class="nav-item">
-                                            <a class="nav-link" href="#education" onclick="displayNavbar()">Education</a>
-                                        </li class="nav-item">
-                                        <li class="nav-item">
-                                            <a class="nav-link" href="#contact" onclick="displayNavbar()">Contact</a>
-                                        </li>
-                                    </ul>
-                                </div>
-                        </div>
-                    </nav>
-                </div>
-                <div class="intro">
-                    <h2 class="flex">
-                        Hi,&nbsp;I'm <span class="highlight">Mohammed Mishkath</span>,<br>
-                        I'm a Software Developer
-                    </h2>
-                </div>
+    <!-- social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mohammed Mishkath">
+    <meta property="og:title" content="Mohammed Mishkath — Software Engineer &amp; Acting Tech Lead">
+    <meta property="og:description" content="Software Engineer (Acting Tech Lead) targeting Senior Java Developer, Senior Software Engineer and Tech Lead roles. 7+ years across banking, fintech and telecom.">
+    <meta property="og:url" content="https://mdm0764.github.io/Resume/">
+    <meta property="og:image" content="https://mdm0764.github.io/Resume/images/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mohammed Mishkath — Software Engineer and Acting Tech Lead, Java backend, banking and telecom">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohammed Mishkath — Software Engineer &amp; Acting Tech Lead">
+    <meta name="twitter:description" content="Software Engineer (Acting Tech Lead) targeting Senior Java Developer, Senior Software Engineer and Tech Lead roles. 7+ years across banking, fintech and telecom.">
+    <meta name="twitter:image" content="https://mdm0764.github.io/Resume/images/og-cover.jpg">
+    <meta name="twitter:image:alt" content="Mohammed Mishkath — Software Engineer and Acting Tech Lead, Java backend, banking and telecom">
+
+    <link rel="icon" type="image/svg+xml" href="images/mm.svg">
+    <link rel="apple-touch-icon" href="images/mm.png">
+    <meta id="themeColor" name="theme-color" content="#080c12">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Muli:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        (function () {
+            document.documentElement.classList.add('js');
+            var theme = 'dark';
+            try {
+                var stored = localStorage.getItem('theme');
+                if (stored === 'light' || stored === 'dark') {
+                    theme = stored;
+                } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    theme = 'light';
+                }
+            } catch (e) { }
+            document.documentElement.setAttribute('data-theme', theme);
+            var meta = document.getElementById('themeColor');
+            if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f8fc' : '#080c12');
+        })();
+    </script>
+    <noscript>
+        <style>[data-reveal]{opacity:1 !important;transform:none !important;}</style>
+    </noscript>
+
+    <title>Mohammed Mishkath | Java Backend Engineer &amp; Acting Tech Lead</title>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mohammed Mishkath",
+        "jobTitle": "Software Engineer / Acting Tech Lead",
+        "email": "mailto:mishkath22@gmail.com",
+        "telephone": "+91-95385-57080",
+        "url": "https://mdm0764.github.io/Resume/",
+        "image": "https://mdm0764.github.io/Resume/images/og-cover.jpg",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bengaluru",
+            "addressCountry": "IN"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/mohammed-mishkath-0bb84a168/",
+            "https://github.com/MDM0764"
+        ],
+        "knowsAbout": ["Java", "Spring Boot", "Apache Kafka", "Microservices", "Oracle FLEXCUBE", "Kubernetes"]
+    }
+    </script>
+</head>
+<body>
+    <!-- interactive background + cursor halo -->
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="cursor-halo" id="cursorHalo" aria-hidden="true"></div>
+
+    <!-- navigation -->
+    <header class="site-nav" id="siteNav">
+        <div class="shell nav-inner">
+            <a class="brand" href="#home">
+                <img src="images/mm.svg" alt="Mohammed Mishkath logo">
+                <span>Mohammed Mishkath</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#remote">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun" aria-hidden="true"></i>
+                </button>
+
+                <a class="btn btn-primary nav-cta" href="Mohammed_Mishkath_CV.pdf" download>
+                    <i class="fas fa-download"></i> CV
+                </a>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
     </header>
-<!---body part-->
 
-<!--About section-->
-<section id="about">
-         <div class="container">
-        <h3 class="heading mt-4 mb-4" data-aos="fade-up"><span>About Me</span></h3> 
-        <div class="row mt-4 mb-4">
-            <div class="col-md-6">
-                <div class="container" id="introDesc" >
-                    <div class="aboutMe justify-content-center" data-aos="fade-right" data-aos-duration="1000">
-                        <img style = "display:inline" src="./images/reading.jpg" alt="">
-                    </div>   
-                    <br>   
-                    <br>   
-                    <p style="font-weight: 500;" data-aos="fade-right" data-aos-duration="1500">I'm a Software Developer for Qness Software in Bangalore, India.
-                        I have passion for coding, problem solving and Ui Effects.
-                        Let's make something amazing.</p>
-                </div>
+    <main id="main">
+    <!-- hero -->
+    <section class="hero" id="home">
+        <div class="shell hero-inner">
+            <p class="hero-eyebrow"><span class="dot"></span> Bengaluru, India &middot; Open to remote &amp; global relocation</p>
+            <h1>Mohammed<br><span class="accent">Mishkath</span></h1>
+            <p class="hero-role">Software Engineer &middot; Acting Tech Lead</p>
+            <p class="hero-targets"><span>Targeting</span> Senior Java Developer &middot; Senior Software Engineer &middot; Tech Lead</p>
+            <p class="hero-lead">I modernise legacy banking and telecom platforms — 40% more message throughput, 20% lower infrastructure cost, and zero-downtime Kafka migrations.</p>
+
+            <div class="hero-meta">
+                <a href="mailto:mishkath22@gmail.com"><i class="fas fa-envelope"></i> mishkath22@gmail.com</a>
+                <a href="tel:+919538557080"><i class="fas fa-phone"></i> +91 95385 57080</a>
+                <a href="https://www.linkedin.com/in/mohammed-mishkath-0bb84a168/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> linkedin.com/mohammedmishkath</a>
+                <a href="https://github.com/MDM0764" target="_blank" rel="noopener"><i class="fab fa-github"></i> github.com/MDM0764</a>
             </div>
-          <div class="col-md-6">
-            <h3 class="heading mt-4 mb-4" data-aos="fade-left"> <span>Skills</span></h3>
-                <div class="container m-4">
-                    <div class="d-flex flex-row justify-content-around">
-                        <div class="skills" id="html" data-aos="fade-left" data-aos-duration="1000">
-                            <div class="overl">
-                                <p>HTML 5</p>
-                            </div>                    
-                        </div>
-                        <div class="skills" id="css" data-aos="fade-left" data-aos-duration="1500">
-                            <div class="overl">
-                                <p>CSS 3</p>
-                            </div>  
-                        </div>
-                        <div class="skills" id="js" data-aos="fade-left" data-aos-duration="2000">
-                            <div class="overl">
-                                <p>JavaScript</p>
-                            </div> 
-                        </div>
-                        <div class="skills" id="java" data-aos="fade-left" data-aos-duration="2500">                           
-                            <div class="overl">
-                                <p>Java</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="container m-4">
-                    <div class="d-flex flex-row justify-content-around">
-                        <div class="skills" id="git" data-aos="fade-left" data-aos-duration="1000">
-                            <div class="overl">
-                                <p>Git</p>
-                            </div> 
-                        </div>
-                        <div class="skills" id="mySQL" data-aos="fade-left" data-aos-duration="1500">
-                            <div class="overl">
-                                <p>MySQL</p>
-                            </div> 
-                        </div>
-                        <div class="skills" id="servlet" data-aos="fade-left" data-aos-duration="2000">
-                            <div class="overl">
-                                <p>Servlets</p>
-                            </div> 
-                        </div>
-                        <div class="skills" id="python" data-aos="fade-left" data-aos-duration="2500">
-                            <div class="overl">
-                                <p>Python</p>
-                            </div> 
-                        </div>
-                    </div>                
-                    <h3 class="heading mt-4 mb-4" data-aos="fade-left"><span>Interests </span></h3>
-                    <div class="d-flex flex-row justify-content-center" Style="width:100%;">
-                        <div class="card-deck" id="interest">
-                            <div class="card col-lg-3"  data-aos="fade-left" data-aos-duration="1000" id="interestCard1">
-                                <img class="card-img-top img-fluid " src="./images/computerHardware.jpg" alt="Card image cap">
-                               <p class="card-title">Computer Hardware</p>
-                            </div>
-                            <div class="card col-lg-3"  data-aos="fade-left" data-aos-duration="1500" id="interestCard2">
-                                <img class="card-img-top img-fluid " src="./images/gaming.jpg" alt="Card image cap">
-                                <p class="card-title">Gaming</p>
-                            </div>
-                            <div class="card col-lg-3"  data-aos="fade-left" data-aos-duration="1000" id="interestCard3">
-                                <img class="card-img-top img-fluid " src="./images/exploring.jpg" alt="Card image cap">
-                                <p class="card-title">Exploring</p>
-                            </div>
-                            <div class="card col-lg-3"  data-aos="fade-left" data-aos-duration="1500" id="interestCard4">
-                                <img class="card-img-top img-fluid " src="./images/reading.jpg" alt="Card image cap">
-                               <p class="card-title">Reading</p>
-                            </div>
-                    </div>
-                  </div>             
-          </div>
+
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="Mohammed_Mishkath_CV.pdf" download><i class="fas fa-download"></i> Download CV</a>
+                <a class="btn btn-ghost" href="#contact"><i class="fas fa-paper-plane"></i> Get in touch</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat"><strong>7+</strong><span>Years experience</span></div>
+                <div class="stat"><strong>40%</strong><span>Throughput gain</span></div>
+                <div class="stat"><strong>20%</strong><span>Infra cost saved</span></div>
+                <div class="stat"><strong>4</strong><span>Engineers led</span></div>
+            </div>
         </div>
-    </div>
-</div>
-    <div class="container">
-        <h3 class="heading" data-aos="fade-up"> <span>Projects</span></h3>
-        <div class="d-flex flex-row justify-content-around" Style="width:100%;">
-            <div class="card-deck">
-                <div class="card col-lg-4" data-aos="fade-right" data-aos-duration="1000">
-                    <img class="card-img-top img-fluid " src="./images/gaming.jpg" alt="Card image cap">  
-                    <div class="text">
-                        <div class="bold">BigMart Sales Prediction</div>
-                        <span class="highlight">Python</span> 
-                        <br/>
-                        <a class="button" href="https://github.com/MDM0764/ML">Code</a>
-                    </div>                         
-                      </div>  
-                <div class="card col-lg-4" data-aos="fade-up" data-aos-duration="1000">
-                    <img class="card-img-top img-fluid " src="./images/gaming.jpg" alt="Card image cap">  
-                    <div class="text">
-                        <div class="bold">&nbsp;Library Mangement</div>
-                        <span class="highlight">JS/PHP</span> <br/>
-                        <a class="button" href="https://github.com/MDM0764/ML">Code</a>
-                    </div>                         
-                      </div>                           
-                
-                <div class="card col-lg-4" data-aos="fade-left" data-aos-duration="1000">
-                    <img class="card-img-top img-fluid" src="./images/gaming.jpg" alt="Card image cap">       
-                    <div class="text">
-                        <div class="bold">&nbsp;Hotel Management</div>
-                        <span class="highlight">Java</span> <br/>
-                        <a class="button" href="https://github.com/MDM0764/ML">Code</a>
-                    </div>                         
+    </section>
+
+    <!-- professional summary -->
+    <section class="section" id="summary">
+        <div class="shell">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow">Professional Summary</p>
+                <h2 class="section-title">Engineering modern platforms<br>from legacy foundations</h2>
+            </div>
+
+            <div class="panel summary-panel" data-reveal>
+                <p>Software Engineer (Acting Tech Lead) with 7+ years across banking, fintech and telecom, modernising legacy applications onto Java&nbsp;21, Spring Boot, REST APIs, microservices, Kafka and PostgreSQL&nbsp;/&nbsp;MongoDB. Led and architected the S-NOC monolith-to-microservices migration for a platform designed for 5,000+ concurrent users — raising message throughput 40% by moving ActiveMQ to Kafka and cutting infrastructure cost 20% through containerised deployment. Mentors engineers and works written-first across time zones; targeting remote or relocation-based senior backend and tech-lead roles.</p>
+                <div class="chip-row">
+                    <span class="chip">Banking</span>
+                    <span class="chip">Fintech</span>
+                    <span class="chip">Telecom</span>
+                    <span class="chip">Open worldwide</span>
                 </div>
             </div>
         </div>
-    
+    </section>
 
-</section>
-<!--About sectionend-->
-        <!--Work section-->
-        <section id="workExperience">
-            <div class="container">
-                <h3 class="pb-3 pt-2 heading" data-aos="fade-up"><span>Work Experience</span></h3> 
-                <div class="container" data-aos="fade-up">
-                <div class="row align-items-center how-it-works d-flex">
-                    <div class="col-2 text-center bottom d-inline-flex justify-content-center align-items-center">
-                      <div class="circle font-weight-bold">1</div>
-                    </div>
-                    <div class="col-lg-8 col-md-8">
-                      <h5>July 2019 - present &nbsp Qness Software</h5>
-                        <p>Acting as an associate software developer for developing a web platform.</p>          
-                        <em><i>Key Responsibilities:</i></em>  
-                        <ul>
-                            <li>Analyzing information for designing new features to be implemented on the platform.</li>
-                            <li>Planning and implementing new features in the platform.</li>
-                            <li>Maintenance and upgrading of features.</li>
-                            <li>Testing and evaluation of features.</li>
-                            <li>Deployment of features on web platform.</li>
-                            <li>Writing and implementing efficient code.</li>
-                            <li>UI design.</li>
-                        </ul>         
-                    </div>
-                  </div>
-                  <div class="row timeline" >
-                      <div class="col-2" id="d1">
-                          <div class="corner top-right"></div>
-                      </div>
-                      <div class="col-8" id="d2">
-                          <hr/>
-                      </div>
-                      <div class="col-2" id="d3">
-                          <div class="corner left-bottom"></div>                           
-                      </div>
-                  </div>
-                 <!---button to download resume-->
-                 <div class="row">
-                 <div class="col-2">&nbsp;</div>
-                <div class="col-8">&nbsp;</div>
-                 <div class="container-fluid col-2">
-                    <div class="row justify-content-center btn btn-dark">
-                        <a href="./MOHAMMED MISHKATH.docx" id ="CV">Download my CV</a>
-                    </div>
-                </div> 
+    <!-- technical skills -->
+    <section class="section alt" id="skills">
+        <div class="shell">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow">Technical Skills</p>
+                <h2 class="section-title">The toolkit behind the delivery</h2>
             </div>
-                </div>
+
+            <div class="skills-grid">
+                <article class="panel skill-card" data-reveal>
+                    <h3><i class="fas fa-code"></i> Languages &amp; Frameworks</h3>
+                    <div class="chip-row">
+                        <span class="chip">Java 17/21</span>
+                        <span class="chip">Spring Boot</span>
+                        <span class="chip">Spring Cloud</span>
+                        <span class="chip">Spring MVC</span>
+                        <span class="chip">Spring Data JPA</span>
+                        <span class="chip">Spring Batch</span>
+                        <span class="chip">Hibernate</span>
+                        <span class="chip">Apache Camel</span>
+                        <span class="chip">JWT / OAuth2</span>
+                    </div>
+                </article>
+
+                <article class="panel skill-card" data-reveal>
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="chip-row">
+                        <span class="chip">Oracle</span>
+                        <span class="chip">PL/SQL</span>
+                        <span class="chip">PostgreSQL</span>
+                        <span class="chip">MySQL</span>
+                        <span class="chip">MongoDB</span>
+                        <span class="chip">Redis</span>
+                        <span class="chip">ACID &amp; Isolation</span>
+                        <span class="chip">Indexing &amp; Query Tuning</span>
+                        <span class="chip">Eventual Consistency</span>
+                    </div>
+                </article>
+
+                <article class="panel skill-card" data-reveal>
+                    <h3><i class="fas fa-sitemap"></i> Architecture &amp; Messaging</h3>
+                    <div class="chip-row">
+                        <span class="chip">Microservices</span>
+                        <span class="chip">REST APIs</span>
+                        <span class="chip">API Gateway</span>
+                        <span class="chip">Monolith-to-microservices</span>
+                        <span class="chip">SAGA</span>
+                        <span class="chip">Apache Kafka</span>
+                        <span class="chip">ActiveMQ</span>
+                    </div>
+                </article>
+
+                <article class="panel skill-card" data-reveal>
+                    <h3><i class="fas fa-server"></i> DevOps</h3>
+                    <div class="chip-row">
+                        <span class="chip">Docker</span>
+                        <span class="chip">Kubernetes</span>
+                        <span class="chip">Jenkins</span>
+                        <span class="chip">Git</span>
+                        <span class="chip">GitLab</span>
+                        <span class="chip">Maven</span>
+                        <span class="chip">AWS (EC2)</span>
+                    </div>
+                </article>
+
+                <article class="panel skill-card" data-reveal>
+                    <h3><i class="fas fa-laptop-code"></i> Java EE &amp; Web Services</h3>
+                    <div class="chip-row">
+                        <span class="chip">Struts 2</span>
+                        <span class="chip">JSP</span>
+                        <span class="chip">SOAP / JAX-WS</span>
+                        <span class="chip">REST</span>
+                        <span class="chip">XML / JSON</span>
+                    </div>
+                </article>
+
+                <article class="panel skill-card" data-reveal>
+                    <h3><i class="fas fa-vial"></i> Testing &amp; Observability</h3>
+                    <div class="chip-row">
+                        <span class="chip">JUnit</span>
+                        <span class="chip">Mockito</span>
+                        <span class="chip">SonarQube</span>
+                        <span class="chip">Agile / Scrum</span>
+                        <span class="chip">Jira</span>
+                        <span class="chip">Grafana</span>
+                        <span class="chip">Logging &amp; Alerting</span>
+                        <span class="chip">Design Patterns</span>
+                    </div>
+                </article>
             </div>
-        </section>
-        
-        <!--Education section-->
-        <section id="education"> 
-            <div class="container col-md-12">
-                <h3 class="heading" data-aos="fade-up"> <span>Education</span></h3>
-            <div class="card-deck" Style="width:80%; margin-left: 10%;">
-                <div class="col-md">
-                <div class="card" data-aos="fade-right" data-aos-duration="1000">
-                    <div class="card-body">
-                        <div class="card-title">
-                            <h5>Ghousia College of Engineering</h5>
-                        </div>
-                        <div>
-                            <p><i class="fa fa-graduation-cap"></i>B.E(CS) - CGPA</p>
-                            <div class="progress">
-                                <div class="progress-bar bg-dark progress-bar-striped progress-bar-animated" style="width:69%">6.9</div>
-                            </div>
-                            </div>
-                    </div>
-                </div>
-                </div>
-                <div class="col-md">
-                <div class="card col-md" data-aos="fade-up" data-aos-duration="1000">
-                    <div class="card-body">
-                        <div class="card-title">
-                            <h5>Cathedral PU College</h5>                            
-                          </div>
-                        <div>
-                            <br>
-                            <p><i class="fa fa-graduation-cap"></i>PCMB</p>
-                            <div class="progress">
-                                <div class="progress-bar bg-dark progress-bar-striped progress-bar-animated" style="width:75%">75%</div>
-                            </div>
-                            </div>
-                    </div>
-                    </div>
-                </div>
-                <div class="col-md">
-                <div class="card col-md" data-aos="fade-left" data-aos-duration="1000">
-                    <div class="card-body">
-                        <div class="card-title">
-                            <h5>Seventh-Day Adventist School</h5>
-                        </div>
-                        <p><i class="fa fa-graduation-cap"></i>10th ICSE</p>
-                        <div>
-                            <div class="progress">
-                                <div class="progress-bar bg-dark progress-bar-striped progress-bar-animated" style="width:64%">64%</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                </div>
+        </div>
+    </section>
+
+    <!-- professional experience -->
+    <section class="section" id="experience">
+        <div class="shell">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow">Professional Experience</p>
+                <h2 class="section-title">Seven years, three products</h2>
             </div>
-        </div>        
-        </section>
-        
-        <footer class="container pt-4" id="contact">
-            <div class="container col-md-8 col-sm-8">
-                <h3 class="heading" data-aos="fade-up"><span>Contact</span></h3>                
-                <h2 class="pt-4">Get In Touch</h2>
-                <div class="container" id = "context" data-aos="fade-down">
-                    <p>I'm actively looking for any new opportunities, I wish to work with a diverse team that works towards contributing to the company’s vision and goals.
-                        my inbox is always open.</p>                                   
-                </div>
-                    <a class= "btn btn-dark" id="mailBtn" href="mailto:mishkath22@gmail.com">Say Hello </a>
-                </div>
-                <div class="container" id="stl">
-                    <ul>
-                        <li>
-                            <a class="center" href="https://github.com/MDM0764" target="_blank">
-                                <i class="fab fa-github fa-lg color" aria-hidden="true"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="center" href="https://www.linkedin.com/in/mohammed-mishkath-0bb84a168/" target="_blank">
-                                <i class="fab fa-linkedin fa-lg color" aria-hidden="true"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="center" href="https://www.facebook.com/mohammad.mishkath" target="_blank">
-                                <i class="fab fa-facebook-square fa-lg color" aria-hidden="true"></i>
-                            </a>
-                        </li>  
-                        <li></li>      
+
+            <div class="timeline">
+                <article class="timeline-item" data-reveal>
+                    <div class="job-head">
+                        <div>
+                            <h3 class="job-role">Software Engineer (Acting Tech Lead)</h3>
+                            <p class="job-company">Enhancesys Innovations &middot; Bangalore, India</p>
+                        </div>
+                        <span class="job-date">June 2023 — Present</span>
+                    </div>
+                    <p class="job-product">Product: <span class="kw">S-NOC</span> — a centralized platform digitizing sales, distribution, and supply-chain operations for telecom operators (Smartfren; Ooredoo Qatar and Algeria).</p>
+                    <ul class="job-bullets">
+                        <li>Architected and led the S-NOC migration from a monolith to containerised microservices on <span class="kw">Kubernetes</span> (Java 21, Spring Boot, Docker), starting as sole engineer; cut infrastructure cost <span class="kw">20%</span> with no loss of functionality.</li>
+                        <li>Migrated the messaging backbone from ActiveMQ to <span class="kw">Apache Kafka</span> — ~250K → <span class="kw">350K</span> messages/day, a 40% throughput gain, with <span class="kw">zero downtime</span> across consumer groups.</li>
+                        <li>Implemented event-driven <span class="kw">SAGA</span> workflows to handle distributed transactions and failures across services.</li>
+                        <li>Designed a central <span class="kw">Spring Cloud Gateway</span> with Redis rate limiting and JWT/OAuth2, handling up to <span class="kw">5,000 requests per second</span>.</li>
+                        <li>Recruited and led <span class="kw">four engineers</span> for 12+ months — sprint planning, code reviews, and mentoring two engineers to own modules from a high-level brief.</li>
+                        <li>Diagnosed third-party schema changes and slow APIs via logs and <span class="kw">Grafana</span>, adding timeouts and exception handling; also modernised reporting with async <span class="kw">Spring Batch</span> and deduplicated utilities.</li>
                     </ul>
+                </article>
+
+                <article class="timeline-item" data-reveal>
+                    <div class="job-head">
+                        <div>
+                            <h3 class="job-role">Java Developer (Contract, Oracle)</h3>
+                            <p class="job-company">Sharobi Technologies &middot; Bangalore, India</p>
+                        </div>
+                        <span class="job-date">May 2022 — June 2023</span>
+                    </div>
+                    <p class="job-product">Product: <span class="kw">Oracle FLEXCUBE</span> — a core banking platform used by a large Indian public-sector bank.</p>
+                    <ul class="job-bullets">
+                        <li>Built a <span class="kw">PL/SQL</span> fee-deduction engine with transactional integrity — dynamic fee structures from configuration tables, date and holiday rules, and zero-value handling; runs on every transaction.</li>
+                        <li>Integrated <span class="kw">NCMC (National Common Mobility Card)</span> capabilities into <span class="kw">CASA</span> account frameworks with a cross-functional team, enabling multi-modal transit payments.</li>
+                        <li>Designed and documented Generic File Upload (GEFU) workflows for data integration, replacing manual data entry.</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item" data-reveal>
+                    <div class="job-head">
+                        <div>
+                            <h3 class="job-role">Associate Software Developer</h3>
+                            <p class="job-company">Qness Software &middot; Bangalore, India</p>
+                        </div>
+                        <span class="job-date">July 2019 — May 2022</span>
+                    </div>
+                    <p class="job-product">Product: Horizon — a fintech web platform for consolidated financial asset analysis and auditing.</p>
+                    <ul class="job-bullets">
+                        <li>Developed responsive financial dashboards for client reporting (Struts 2, JSP, MySQL, Java 8).</li>
+                        <li>Built and consumed SOAP web services using JAX-WS, with AJAX-based data exchange between the Struts 2/JSP frontend and backend systems.</li>
+                        <li>Automated server-side data processing and implemented audit and reporting modules in JSP, reducing manual effort and improving transparency for audit teams.</li>
+                        <li>Collaborated remotely with an overseas engineering manager for about a year, building strong async-communication habits across time zones.</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="section-cta" data-reveal>
+                <a class="btn btn-primary" href="Mohammed_Mishkath_CV.pdf" download><i class="fas fa-download"></i> Download full CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- personal projects -->
+    <section class="section alt" id="projects">
+        <div class="shell">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow">Personal Projects</p>
+                <h2 class="section-title">Built outside of work</h2>
+            </div>
+
+            <article class="panel project-card" data-reveal>
+                <div class="project-head">
+                    <div>
+                        <h3 class="project-title">Resume Analyzer</h3>
+                        <p class="project-sub">Full-stack AI application · Spring Boot + React/Vite.js</p>
+                    </div>
+                    <a class="btn btn-ghost" href="https://github.com/MDM0764/ResumeAnalyzer" target="_blank" rel="noopener"><i class="fab fa-github"></i> View code</a>
                 </div>
-                <div class="container" id="str">
-                    <p><a href="mailto:mishkath22@gmail.com">mishkath22@gmail.com</a></p>
-                </div>               
-        </footer>
-        <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-        <script src="js/main.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js" integrity="sha384-b/U6ypiBEHpOf/4+1nzFpr53nxSS+GLCkfwBdFNTxtclqqenISfwAzpKaMNFNmj4" crossorigin="anonymous"></script>
-        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/js/bootstrap.min.js" integrity="sha384-h0AbiXch4ZDo7tp9hKZ4TsHbi047NrKGLO3SEJAg45jXxnGIfYzk4Si90RDIqNm1" crossorigin="anonymous"></script>
-        <script src="https://code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
-        <script>
-            AOS.init();           
-        </script>
-    </body>
+                <p class="project-desc">Full-stack project integrated with multiple <span class="kw">LLM providers</span> (Gemini, DeepSeek, Ollama) to analyze resumes against job descriptions; generates AI reviews, suggestions, and a chat interface. Uses Java 21 <span class="kw">virtual threads</span> and is containerized with Docker/Kubernetes for hands-on deployment practice outside production.</p>
+                <div class="project-links">
+                    <a class="btn btn-ghost" href="https://github.com/MDM0764/ResumeAnalyzer/blob/master/linkedin-video.mp4" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch demo</a>
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/feed/update/urn:li:activity:7479428591475220481/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn post</a>
+                </div>
+                <div class="chip-row">
+                    <span class="chip">Spring Boot</span>
+                    <span class="chip">React / Vite</span>
+                    <span class="chip">Java 21</span>
+                    <span class="chip">LLM APIs</span>
+                    <span class="chip">Docker</span>
+                    <span class="chip">Kubernetes</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- education & certifications -->
+    <section class="section" id="education">
+        <div class="shell">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow">Education &amp; Certifications</p>
+                <h2 class="section-title">Foundations and continued learning</h2>
+            </div>
+
+            <div class="two-col">
+                <article class="panel edu-card" data-reveal>
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Bachelor of Engineering (Computer Science)</h3>
+                    <p class="edu-org">Ghousia College of Engineering, VTU &middot; India</p>
+                    <span class="job-date">2015 — 2019</span>
+                </article>
+
+                <article class="panel edu-card" data-reveal>
+                    <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Certified Agile Scrum Master (CASM)</h3>
+                    <p class="edu-org">Council of Human Resource Development (CHRD) &middot; Oman</p>
+                    <span class="job-date">2025</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- remote & relocation -->
+    <section class="section alt" id="remote">
+        <div class="shell">
+            <div class="section-head" data-reveal>
+                <p class="eyebrow">Remote &amp; Relocation</p>
+                <h2 class="section-title">Remote today, global next</h2>
+            </div>
+
+            <div class="remote-grid">
+                <article class="panel remote-card" data-reveal>
+                    <i class="fas fa-globe"></i>
+                    <h3>3+ years remote delivery</h3>
+                    <p>3+ total years delivering remotely, including a full year reporting to an overseas engineering manager across time zones, currently in a hybrid arrangement.</p>
+                </article>
+                <article class="panel remote-card" data-reveal>
+                    <i class="fas fa-pen-fancy"></i>
+                    <h3>Written-first collaboration</h3>
+                    <p>Async status updates, design documents, and review notes consumed by distributed stakeholders — decisions documented, not lost in calls.</p>
+                </article>
+                <article class="panel remote-card" data-reveal>
+                    <i class="fas fa-user-check"></i>
+                    <h3>End-to-end ownership</h3>
+                    <p>Comfortable owning delivery end-to-end with minimal supervision — began the S-NOC migration as sole engineer and owned early architecture decisions.</p>
+                </article>
+            </div>
+
+            <div class="panel relocation-panel" data-reveal>
+                <div class="relocation-copy">
+                    <p class="eyebrow">Global opportunities</p>
+                    <h3>Open to relocation worldwide</h3>
+                    <p>Available for backend engineering roles globally — alongside fully remote positions. Experienced in Banking, Fintech, and Telecom.</p>
+                </div>
+                <ul class="relocation-facts">
+                    <li><span>Current location</span><strong>Bengaluru, India</strong></li>
+                    <li><span>Relocation</span><strong>Global &middot; Remote</strong></li>
+                    <li><span>Visa</span><strong>Employer-sponsored</strong></li>
+                    <li><span>Documents</span><strong>Ready for attestation</strong></li>
+                    <li><span>Passport</span><strong>Valid</strong></li>
+                    <li><span>Notice period</span><strong>30 days</strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- contact -->
+    <footer class="section contact" id="contact">
+        <div class="shell contact-inner">
+            <p class="eyebrow">Contact</p>
+            <h2 class="contact-title">Let’s build something reliable.</h2>
+            <p class="contact-lead">I’m open to new opportunities — fully remote or on-site anywhere — and enjoy working with diverse teams contributing to a company’s vision and goals. My inbox is always open.</p>
+
+            <div class="hero-actions contact-actions">
+                <a class="btn btn-primary" href="mailto:mishkath22@gmail.com"><i class="fas fa-envelope"></i> Say hello</a>
+                <a class="btn btn-ghost" href="Mohammed_Mishkath_CV.pdf" download><i class="fas fa-download"></i> Download CV</a>
+            </div>
+
+            <div class="contact-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Bengaluru, India</span>
+                <span><i class="fas fa-clock"></i> IST (UTC+5:30)</span>
+                <span><i class="fas fa-globe-asia"></i> Remote or global relocation · 30-day notice</span>
+                <span><i class="fas fa-language"></i> English (fluent), Hindi</span>
+            </div>
+
+            <div class="social-row">
+                <a href="https://github.com/MDM0764" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/mohammed-mishkath-0bb84a168/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/919538557080" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:mishkath22@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <p class="footer-note">© 2026 Mohammed Mishkath &middot; Software Engineer &middot; Acting Tech Lead</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
 </html>
