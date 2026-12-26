@@ -963,6 +963,12 @@ button:focus-visible {
   margin-bottom: 16px;
 }
 
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .project-title {
   font-size: 1.25rem;
   font-weight: 800;

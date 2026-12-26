@@ -471,12 +471,15 @@
                 <div class="project-head">
                     <div>
                         <h3 class="project-title">Resume Analyzer</h3>
-                        <p class="project-sub">Personal project · Spring Boot + Spring AI + React/Vite</p>
+                        <p class="project-sub">Personal project · Spring Boot + Spring AI + React/Vite · live on AWS</p>
                     </div>
-                    <a class="btn btn-ghost" href="https://github.com/MDM0764/ResumeAnalyzer" target="_blank" rel="noopener"><i class="fab fa-github"></i> View code</a>
+                    <div class="project-actions">
+                        <a class="btn btn-primary" href="https://d3n3irg4c40wfp.cloudfront.net/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live demo</a>
+                        <a class="btn btn-ghost" href="https://github.com/MDM0764/ResumeAnalyzer" target="_blank" rel="noopener"><i class="fab fa-github"></i> View code</a>
+                    </div>
                 </div>
-                <p class="project-desc">A full-stack application that compares resumes against job descriptions and produces AI reviews, suggestions, and a chat interface. Integrates multiple <span class="kw">LLM providers</span> through Spring AI, uses a Java 21 <span class="kw">virtual-thread executor</span> for chat, and ships with Docker, docker-compose, and Kubernetes manifests.</p>
-                <p class="project-note"><i class="fas fa-info-circle"></i> This project demonstrates architectural choices — provider abstraction, concurrency model, containerisation — not production scale.</p>
+                <p class="project-desc">A full-stack app that compares a .docx resume against a job description and returns an honest review, suggested changes, and a follow-up chat. Integrates multiple <span class="kw">LLM providers</span> through Spring AI (DeepSeek and Gemini live, Ollama locally), uses a Java 21 <span class="kw">virtual-thread executor</span> for chat, and is deployed serverless on AWS: a React/Vite SPA in a private S3 bucket behind <span class="kw">CloudFront</span>, with /v1/* routed to a containerised Spring Boot <span class="kw">Lambda</span> (ARM64/Graviton, Lambda Web Adapter) running ECR images tagged by Git SHA. The stack is defined with <span class="kw">AWS CDK</span> across four stacks (ECR, API, Site, Observability); CloudWatch alarms for Lambda errors, throttles, p95 latency and CloudFront 5xx feed SNS alerts, and structured ECS logs are retained for one week.</p>
+                <p class="project-note"><i class="fas fa-info-circle"></i> Personal project — live on AWS but deliberately cost-capped (reserved concurrency 5); built for hands-on serverless and CDK practice, not production scale.</p>
                 <div class="project-links">
                     <a class="btn btn-ghost" href="https://github.com/MDM0764/ResumeAnalyzer/blob/master/linkedin-video.mp4" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch demo</a>
                     <a class="btn btn-ghost" href="https://www.linkedin.com/feed/update/urn:li:activity:7479428591475220481/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn post</a>
@@ -486,7 +489,12 @@
                     <span class="chip">Spring Boot</span>
                     <span class="chip">Spring AI</span>
                     <span class="chip">React / Vite</span>
-                    <span class="chip">Ollama / Gemini / DeepSeek</span>
+                    <span class="chip">DeepSeek · Gemini · Ollama (local)</span>
+                    <span class="chip">AWS CDK</span>
+                    <span class="chip">S3 + CloudFront</span>
+                    <span class="chip">Lambda (ARM64)</span>
+                    <span class="chip">ECR</span>
+                    <span class="chip">CloudWatch / SNS</span>
                     <span class="chip">Docker</span>
                     <span class="chip">docker-compose</span>
                     <span class="chip">Kubernetes</span>
@@ -539,6 +547,11 @@
                         <span class="chip">Spring AI</span>
                         <span class="chip">React / Vite</span>
                         <span class="chip">Ollama</span>
+                        <span class="chip">AWS CDK</span>
+                        <span class="chip">AWS Lambda</span>
+                        <span class="chip">CloudFront</span>
+                        <span class="chip">S3</span>
+                        <span class="chip">CloudWatch</span>
                     </div>
                 </div>
                 <div class="expertise-tier">
